@@ -24,7 +24,7 @@ cd build_files
 ```
 Tell CMake to use the Qt installation you've installed and configure the project:
 ```
-export CMAKE_PREFIX_PATH=~/Qt/6.6.*/gcc_64:$CMAKE_PREFIX_PATH
+export CMAKE_PREFIX_PATH=$(echo ~/Qt/*/gcc_64):$CMAKE_PREFIX_PATH # replace the asterisk with the installed Qt version if you have more versions installed
 cmake ..
 ```
 And to build and run the application:
