@@ -1,6 +1,6 @@
 # Installing Qt
 
-ScratchCPP Player needs Qt 6.6. Use the official Qt installer (you'll need a Qt account) to install it.
+ScratchCPP Player needs Qt 6.6. Use the [official Qt installer](https://www.qt.io/download-qt-installer-oss) (you'll need a Qt account) to install it.
 Make sure to check the Qt Image Formats module and install MinGW in the installer.
 
 # Building (Qt Creator)
